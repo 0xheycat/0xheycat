@@ -47,6 +47,8 @@ My work usually focuses on practical user-facing prototypes: miniapps, on-chain 
 
 <div align="center">
 
+[![ProdSeal](https://img.shields.io/badge/ProdSeal-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=10B981&labelColor=111827)](https://github.com/0xheycat/prodseal)
+[![ProdSeal npm](https://img.shields.io/npm/v/prodseal?style=for-the-badge&logo=npm&label=npm&color=10B981&labelColor=111827)](https://www.npmjs.com/package/prodseal)
 [![Pursr](https://img.shields.io/badge/Pursr-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/pursr)
 [![isometric-game-skills](https://img.shields.io/badge/isometric--game--skills-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/isometric-game-skills)
 [![Base Checker](https://img.shields.io/badge/Base_Checker-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/baseairdrop)
@@ -57,6 +59,7 @@ My work usually focuses on practical user-facing prototypes: miniapps, on-chain 
 
 | Project | Description | Stack / Focus |
 |---|---|---|
+| [**ProdSeal**](https://github.com/0xheycat/prodseal) · [`npm`](https://www.npmjs.com/package/prodseal) | Zero-dependency codebase preflight scanner, DOM metrology probe & universal AI agent skill (`Claude`, `ChatGPT`, `Antigravity`, `Cursor`, `Copilot`, `Codex`, `Gemini`) — `npx prodseal scan .` | Node.js · SARIF · WCAG · AI Agents |
 | [**Pursr**](https://github.com/0xheycat/pursr) | Visual QA, accessibility audits, screenshot diffing, browser automation, and MCP sessions | Node.js · Playwright · MCP |
 | [**isometric-game-skills**](https://github.com/0xheycat/isometric-game-skills) | Agent-ready toolkit for isometric game systems, sprites, terrain, and pipelines | Python · ComfyUI · Game Dev |
 | [**Base Checker**](https://github.com/0xheycat/baseairdrop) | Base wallet scoring and miniapp-style wallet analysis | TypeScript · Base · Farcaster |

@@ -52,7 +52,7 @@ My work usually focuses on practical user-facing prototypes: miniapps, on-chain 
 [![Pursr](https://img.shields.io/badge/Pursr-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/pursr)
 [![isometric-game-skills](https://img.shields.io/badge/isometric--game--skills-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/isometric-game-skills)
 [![Base Checker](https://img.shields.io/badge/Base_Checker-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/baseairdrop)
-[![Purr Verify MCP](https://img.shields.io/badge/Purr--Verify--MCP-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/Purr-Verify-MCP)
+[![Veriflow MCP](https://img.shields.io/badge/Veriflow--MCP-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/Veriflow-MCP)
 [![Purr GitHub MCP](https://img.shields.io/badge/Purr--github--MCP-Open_Repo-0D1117?style=for-the-badge&logo=github&logoColor=F5B45A&labelColor=111827)](https://github.com/0xheycat/Purr-github-MCP)
 
 </div>
@@ -63,7 +63,7 @@ My work usually focuses on practical user-facing prototypes: miniapps, on-chain 
 | [**Pursr**](https://github.com/0xheycat/pursr) | Visual QA, accessibility audits, screenshot diffing, browser automation, and MCP sessions | Node.js · Playwright · MCP |
 | [**isometric-game-skills**](https://github.com/0xheycat/isometric-game-skills) | Agent-ready toolkit for isometric game systems, sprites, terrain, and pipelines | Python · ComfyUI · Game Dev |
 | [**Base Checker**](https://github.com/0xheycat/baseairdrop) | Base wallet scoring and miniapp-style wallet analysis | TypeScript · Base · Farcaster |
-| [**Purr-Verify-MCP**](https://github.com/0xheycat/Purr-Verify-MCP) | MCP workflow support for repo verification, proof capture, and agent-driven checks | MCP · GitHub · Automation |
+| [**Veriflow MCP**](https://github.com/0xheycat/Veriflow-MCP) | Self-hosted MCP verification, browser QA, and VPS operator runtime with OAuth 2.1 and durable jobs | Bun · Next.js · MCP · OAuth 2.1 |
 | [**Purr-github-MCP**](https://github.com/0xheycat/Purr-github-MCP) | GitHub-focused MCP workflow for cleaner repo operations and agent-assisted development | MCP · GitHub · Developer Tooling |
 
 ---
